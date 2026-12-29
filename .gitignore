@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+venv/
+myenv/
+.env
+*.sqlite3
+uploaded_cvs/
+rapports_pdf/
+*.db
